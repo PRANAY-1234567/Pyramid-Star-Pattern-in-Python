@@ -1,4 +1,4 @@
-📘 Pyramid Star Pattern in Python
+Pyramid Star Pattern in Python
 
 📌 Overview
 
