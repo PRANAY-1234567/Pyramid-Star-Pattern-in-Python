@@ -82,3 +82,5 @@ How string multiplication works in Python
 How to create centered shapes in console output
 
 How loops can control visual structures
+
+<img width="1001" height="753" alt="image" src="https://github.com/user-attachments/assets/c30d69ae-608f-4c64-85fa-3dd54fe92991" />
