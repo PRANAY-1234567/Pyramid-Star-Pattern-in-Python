@@ -1,87 +1,69 @@
-Pyramid Star Pattern in Python
+# Python Pyramid Star Pattern
 
-📌 Overview
+## 📌 Project Description
+This project prints a **centered pyramid star pattern** using Python. It uses a `for` loop and string multiplication to print stars in an increasing order, with spaces to keep the pyramid properly aligned.
 
-This Python program prints a centered pyramid star (*) pattern using loops and string multiplication.
-It demonstrates fundamental programming concepts such as loops, string repetition, and pattern formation.
+## 💻 Source Code
 
-The program generates a symmetric pyramid where the number of stars increases on each row.
-
-⚙️ Source Code
+```python
 rows = 5
 
 for i in range(1, rows + 1):
-    print(" " * (rows - i) + "*" * (2*i - 1))
-🧠 How It Works
-1️⃣ Define the Number of Rows
-rows = 5
+    print(" " * (rows - i) + "*" * (2 * i - 1))
+```
 
-Determines the height of the pyramid.
+## 📤 Output
 
-The pyramid will have 5 rows.
-
-2️⃣ Loop Through Each Row
-for i in range(1, rows + 1):
-
-Iterates from 1 to the total number of rows.
-
-Each iteration represents a new row in the pyramid.
-
-3️⃣ Print Leading Spaces
-" " * (rows - i)
-
-Adds spaces before the stars.
-
-Ensures the pyramid stays center-aligned.
-
-4️⃣ Print Stars
-"*" * (2*i - 1)
-
-Generates an odd number of stars.
-
-Pattern follows: 1, 3, 5, 7, 9.
-
-▶️ Sample Output
+```text
     *
    ***
   *****
  *******
 *********
-🔑 Key Concepts Demonstrated
+```
 
-For loops
+## ⚙️ Concepts Used
 
-String multiplication
+- **For Loop:** Repeats the code for each row.
+- **Range Function:** Controls the number of rows.
+- **String Multiplication:** Repeats spaces and stars.
+- **Pattern Printing:** Creates a centered pyramid shape.
 
-Pattern printing logic
+## 🧠 How It Works
 
-Mathematical pattern formula (2*i - 1)
+### 1. Define the Number of Rows
+```python
+rows = 5
+```
+Sets the height of the pyramid to 5 rows.
 
-Text alignment using spaces
+### 2. Iterate Through the Rows
+```python
+for i in range(1, rows + 1):
+```
+Runs the loop from 1 to 5.
 
-⏱️ Time Complexity
+### 3. Print Spaces and Stars
+```python
+print(" " * (rows - i) + "*" * (2 * i - 1))
+```
 
-O(n²)
-Each row prints multiple characters, and the number of characters increases per iteration.
+- `" " * (rows - i)` prints leading spaces to center the pyramid.
+- `"*" * (2 * i - 1)` prints stars in an increasing odd-number sequence (1, 3, 5, 7, 9).
 
-🚀 Customization
+## 🛠️ Requirements
+- Python 3.x
+- VS Code, PyCharm, or any Python editor.
 
-You can change the pyramid height by modifying the rows variable:
+## ▶️ How to Run
 
-rows = 7
+1. Save the code in a file named `pyramid_pattern.py`.
+2. Open the terminal.
+3. Run the following command:
 
-This will produce a larger pyramid.
+```bash
+python pyramid_pattern.py
+```
 
-📚 Learning Outcomes
-
-After understanding this program, you will learn:
-
-How to design pattern-based algorithms
-
-How string multiplication works in Python
-
-How to create centered shapes in console output
-
-How loops can control visual structures
-
-<img width="1001" height="753" alt="image" src="https://github.com/user-attachments/assets/c30d69ae-608f-4c64-85fa-3dd54fe92991" />
+## 🎯 Learning Objective
+To understand Python `for` loops, the `range()` function, string multiplication, and basic pattern-printing logic.
